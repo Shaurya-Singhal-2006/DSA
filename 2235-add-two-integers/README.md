@@ -34,8 +34,9 @@ Explanation: num1 + num2 = -6, so -6 is returned.
 
 | Date (UTC) | Language | Runtime | Beats | Memory | Beats |
 | --- | --- | ---: | ---: | ---: | ---: |
+| [2026-12-26 17:30:26](https://leetcode.com/problems/add-two-integers/submissions/2225355635/) | [Java](./solution.java) | 1 ms | 10.03% | 41.9 MB | 17.47% |
 | [2026-12-26 17:20:27](https://leetcode.com/problems/add-two-integers/submissions/2225348780/) | [Java](./solution.java) | 0 ms | 100.00% | 41.5 MB | 91.13% |
 
-<!-- data:W3siZGF0ZSI6IjIwMjYtMTItMjZUMTc6MjA6MjcuMDAwWiIsInJ1bnRpbWUiOiIwIG1zIiwibWVtb3J5IjoiNDEuNSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMDAsIm1lbW9yeVBlcmNlbnRpbGUiOjkxLjEyNzQsImZpbGUiOiJzb2x1dGlvbi5qYXZhIiwiaWQiOjIyMjUzNDg3ODAsImxhbmd1YWdlIjoiamF2YSJ9XQ== -->
+<!-- data:W3siZGF0ZSI6IjIwMjYtMTItMjZUMTc6MzA6MjYuMDAwWiIsInJ1bnRpbWUiOiIxIG1zIiwibWVtb3J5IjoiNDEuOSBNQiIsInJ1bnRpbWVQZXJjZW50aWxlIjoxMC4wMjg0MDAwMDAwMDAwMDUsIm1lbW9yeVBlcmNlbnRpbGUiOjE3LjQ3MDg5OTk5OTk5OTk4LCJmaWxlIjoic29sdXRpb24uamF2YSIsImlkIjoyMjI1MzU1NjM1LCJsYW5ndWFnZSI6ImphdmEifSx7ImRhdGUiOiIyMDI2LTEyLTI2VDE3OjIwOjI3LjAwMFoiLCJydW50aW1lIjoiMCBtcyIsIm1lbW9yeSI6IjQxLjUgTUIiLCJydW50aW1lUGVyY2VudGlsZSI6MTAwLCJtZW1vcnlQZXJjZW50aWxlIjo5MS4xMjc0LCJmaWxlIjoic29sdXRpb24uamF2YSIsImlkIjoyMjI1MzQ4NzgwLCJsYW5ndWFnZSI6ImphdmEifV0= -->
 
 <!-- /solved:problem -->
