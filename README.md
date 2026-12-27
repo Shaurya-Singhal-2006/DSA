@@ -9,13 +9,14 @@
 
 # LeetCode solutions
 
-**2 solved** · Easy 2 · Medium 0 · Hard 0
+**3 solved** · Easy 2 · Medium 1 · Hard 0
 
 | # | Title | Difficulty | Topics | Languages | Folder |
 | ---: | --- | --- | --- | --- | --- |
 | 1 | [Two Sum](./0001-two-sum/) | Easy | Array, Hash Table | Java | [Open](./0001-two-sum/) |
+| 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Java | [Open](./0005-longest-palindromic-substring/) |
 | 2235 | [Add Two Integers](./2235-add-two-integers/) | Easy | Math | Java | [Open](./2235-add-two-integers/) |
 
-<!-- data:W3sibnVtYmVyIjoxLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDEtdHdvLXN1bSJ9LHsibnVtYmVyIjoyMjM1LCJ0aXRsZSI6IkFkZCBUd28gSW50ZWdlcnMiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJNYXRoIl0sImxhbmd1YWdlcyI6WyJKYXZhIl0sInBhdGgiOiIyMjM1LWFkZC10d28taW50ZWdlcnMifV0= -->
+<!-- data:W3sibnVtYmVyIjoxLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDEtdHdvLXN1bSJ9LHsibnVtYmVyIjo1LCJ0aXRsZSI6Ikxvbmdlc3QgUGFsaW5kcm9taWMgU3Vic3RyaW5nIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6WyJUd28gUG9pbnRlcnMiLCJTdHJpbmciLCJEeW5hbWljIFByb2dyYW1taW5nIiwiTWFuYWNoZXIiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDUtbG9uZ2VzdC1wYWxpbmRyb21pYy1zdWJzdHJpbmcifSx7Im51bWJlciI6MjIzNSwidGl0bGUiOiJBZGQgVHdvIEludGVnZXJzIiwiZGlmZmljdWx0eSI6IkVhc3kiLCJ0b3BpY3MiOlsiTWF0aCJdLCJsYW5ndWFnZXMiOlsiSmF2YSJdLCJwYXRoIjoiMjIzNS1hZGQtdHdvLWludGVnZXJzIn1d -->
 
 <!-- /solved:index -->
