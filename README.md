@@ -9,7 +9,7 @@
 
 # LeetCode solutions
 
-**5 solved** · Easy 4 · Medium 1 · Hard 0
+**6 solved** · Easy 5 · Medium 1 · Hard 0
 
 | # | Title | Difficulty | Topics | Languages | Folder |
 | ---: | --- | --- | --- | --- | --- |
@@ -17,8 +17,9 @@
 | 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | Java | [Open](./0005-longest-palindromic-substring/) |
 | 9 | [Palindrome Number](./0009-palindrome-number/) | Easy | Math | Java | [Open](./0009-palindrome-number/) |
 | 27 | [Remove Element](./0027-remove-element/) | Easy | Array, Two Pointers | Java | [Open](./0027-remove-element/) |
+| 28 | [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm | Java | [Open](./0028-find-the-index-of-the-first-occurrence-in-a-string/) |
 | 2235 | [Add Two Integers](./2235-add-two-integers/) | Easy | Math | Java | [Open](./2235-add-two-integers/) |
 
-<!-- data:W3sibnVtYmVyIjoxLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDEtdHdvLXN1bSJ9LHsibnVtYmVyIjo1LCJ0aXRsZSI6Ikxvbmdlc3QgUGFsaW5kcm9taWMgU3Vic3RyaW5nIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6WyJUd28gUG9pbnRlcnMiLCJTdHJpbmciLCJEeW5hbWljIFByb2dyYW1taW5nIiwiTWFuYWNoZXIiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDUtbG9uZ2VzdC1wYWxpbmRyb21pYy1zdWJzdHJpbmcifSx7Im51bWJlciI6OSwidGl0bGUiOiJQYWxpbmRyb21lIE51bWJlciIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIk1hdGgiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDktcGFsaW5kcm9tZS1udW1iZXIifSx7Im51bWJlciI6MjcsInRpdGxlIjoiUmVtb3ZlIEVsZW1lbnQiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIlR3byBQb2ludGVycyJdLCJsYW5ndWFnZXMiOlsiSmF2YSJdLCJwYXRoIjoiMDAyNy1yZW1vdmUtZWxlbWVudCJ9LHsibnVtYmVyIjoyMjM1LCJ0aXRsZSI6IkFkZCBUd28gSW50ZWdlcnMiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJNYXRoIl0sImxhbmd1YWdlcyI6WyJKYXZhIl0sInBhdGgiOiIyMjM1LWFkZC10d28taW50ZWdlcnMifV0= -->
+<!-- data:W3sibnVtYmVyIjoxLCJ0aXRsZSI6IlR3byBTdW0iLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIkhhc2ggVGFibGUiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDEtdHdvLXN1bSJ9LHsibnVtYmVyIjo1LCJ0aXRsZSI6Ikxvbmdlc3QgUGFsaW5kcm9taWMgU3Vic3RyaW5nIiwiZGlmZmljdWx0eSI6Ik1lZGl1bSIsInRvcGljcyI6WyJUd28gUG9pbnRlcnMiLCJTdHJpbmciLCJEeW5hbWljIFByb2dyYW1taW5nIiwiTWFuYWNoZXIiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDUtbG9uZ2VzdC1wYWxpbmRyb21pYy1zdWJzdHJpbmcifSx7Im51bWJlciI6OSwidGl0bGUiOiJQYWxpbmRyb21lIE51bWJlciIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIk1hdGgiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjAwMDktcGFsaW5kcm9tZS1udW1iZXIifSx7Im51bWJlciI6MjcsInRpdGxlIjoiUmVtb3ZlIEVsZW1lbnQiLCJkaWZmaWN1bHR5IjoiRWFzeSIsInRvcGljcyI6WyJBcnJheSIsIlR3byBQb2ludGVycyJdLCJsYW5ndWFnZXMiOlsiSmF2YSJdLCJwYXRoIjoiMDAyNy1yZW1vdmUtZWxlbWVudCJ9LHsibnVtYmVyIjoyOCwidGl0bGUiOiJGaW5kIHRoZSBJbmRleCBvZiB0aGUgRmlyc3QgT2NjdXJyZW5jZSBpbiBhIFN0cmluZyIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIlR3byBQb2ludGVycyIsIlN0cmluZyIsIlN0cmluZyBNYXRjaGluZyIsIlogQWxnb3JpdGhtIiwiS251dGjigJNNb3JyaXPigJNQcmF0dCBBbGdvcml0aG0iLCJCb3llcuKAk01vb3JlIFN0cmluZy1TZWFyY2ggQWxnb3JpdGhtIl0sImxhbmd1YWdlcyI6WyJKYXZhIl0sInBhdGgiOiIwMDI4LWZpbmQtdGhlLWluZGV4LW9mLXRoZS1maXJzdC1vY2N1cnJlbmNlLWluLWEtc3RyaW5nIn0seyJudW1iZXIiOjIyMzUsInRpdGxlIjoiQWRkIFR3byBJbnRlZ2VycyIsImRpZmZpY3VsdHkiOiJFYXN5IiwidG9waWNzIjpbIk1hdGgiXSwibGFuZ3VhZ2VzIjpbIkphdmEiXSwicGF0aCI6IjIyMzUtYWRkLXR3by1pbnRlZ2VycyJ9XQ== -->
 
 <!-- /solved:index -->
